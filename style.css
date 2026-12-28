@@ -1251,11 +1251,13 @@ a {
 .footer-facade {
   overflow: hidden;
 }
-
 .map-frame {
   position: relative;
   z-index: 1;
-  overflow: visible;
+  overflow: hidden;
+  border-radius: 1rem;
+  isolation: isolate;
+  filter: grayscale(1) sepia(.12) contrast(.9);
 }
 
 .map-frame iframe {
@@ -1264,12 +1266,9 @@ a {
   display: block;
   width: 100%;
   height: 100%;
-  pointer-events: auto;
   border: 0;
-  border-radius: inherit;
+  pointer-events: auto;
   touch-action: auto;
-  -webkit-overflow-scrolling: touch;
-  filter: grayscale(1) sepia(.12) contrast(.9);
 }
 
 .footer-bottom {
