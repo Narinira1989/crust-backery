@@ -15,9 +15,13 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
+
   </head>
   <body id="top">
     <a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
@@ -943,16 +947,10 @@
           />
         </div>
         <div class="map-frame">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3127.0188122721434!2d27.010561675247768!3d38.39481407620296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14bbdce8e9f9a33b%3A0xc90608b10a166422!2sYenikale%2C%20%C5%9Eht.%20Onur%20Akarsu%20Cd%2021%20A%2C%2035320%20Narl%C4%B1dere%2F%C4%B0zmir!5e0!3m2!1sru!2str!4v1798479378124!5m2!1sru!2str"
-            title="Crust Ekşi Maya Fırın konum haritası"
-            width="600"
-            height="450"
-            style="border: 0"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin">
-        </iframe>
+          <div class="map-frame">
+  <div id="bakery-map"></div>
+</div>
+
         </div>
       </div>
       <div class="footer-bottom">

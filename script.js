@@ -157,3 +157,23 @@ document.querySelectorAll(".photo-frame > img, .brand-logo").forEach((image) => 
     image.classList.add("image-missing");
   }
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+  const mapEl = document.getElementById('bakery-map');
+  if (mapEl && typeof L !== 'undefined') {
+    const coords = [38.3948141, 27.0105617];
+    const map = L.map(mapEl, {
+      scrollWheelZoom: false
+    }).setView(coords, 16);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap'
+    }).addTo(map);
+
+    L.marker(coords)
+      .addTo(map)
+      .bindPopup(
+        '<strong>Crust Ekşi Maya Fırın</strong><br><a href="https://www.google.com/maps/search/?api=1&query=Şehit+Onur+Akarsu+Cad+21A+Narlıdere+İzmir" target="_blank" rel="noopener">Yol tarifi al</a>'
+      );
+  }
+});
