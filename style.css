@@ -1098,17 +1098,13 @@ a {
   display: grid;
   width: min(100%, 1300px);
   margin: 0 auto 3rem;
-  grid-template-columns: .8fr 1.1fr 1.1fr;
-  gap: 5%;
-}
-
-.footer-contact {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: 1.2fr 1fr 0.9fr 1.2fr;
+  align-items: start;
+  gap: 2.5rem;
 }
 
 .footer-brand-name {
+  margin-top: -26px;
   display: inline-block;
   color: var(--cream);
   text-decoration: none;
@@ -1151,7 +1147,7 @@ a {
   color: #d7c995;
 }
 
-.footer-contact address {
+.footer-address address {
   margin-top: 1rem;
   color: #f1eee5;
   font-size: .82rem;
@@ -1261,7 +1257,8 @@ a {
   .hero-copy,
   .story-copy,
   .footer-brand,
-  .footer-contact,
+  .footer-address,
+  .footer-hours,
   .footer-order {
     text-align: center;
   }
@@ -1315,14 +1312,10 @@ a {
   }
 
   .footer-brand,
-  .footer-contact,
+  .footer-address,
+  .footer-hours,
   .footer-order {
     grid-column: 1 / -1;
-  }
-
-  .footer-contact {
-    grid-template-columns: 1fr;
-    gap: 1.6rem;
   }
 
   .footer-order h2 {
@@ -1708,6 +1701,8 @@ a {
   }
 
   .footer-brand,
+  .footer-address,
+  .footer-hours,
   .footer-order {
     grid-column: auto;
   }
