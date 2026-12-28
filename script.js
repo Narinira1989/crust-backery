@@ -26,6 +26,13 @@ if (menuToggle && siteMenu) {
     setMenuOpen(false);
   };
 
+  const siteLogo = document.querySelector(".site-logo");
+  siteLogo?.addEventListener("click", (event) => {
+    event.preventDefault();
+    closeMenu();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
   menuToggle.addEventListener("click", () => {
     const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
     setMenuOpen(!isOpen);
