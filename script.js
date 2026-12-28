@@ -1,6 +1,12 @@
 const siteHeader = document.querySelector("[data-site-header]");
 const menuToggle = document.querySelector(".menu-toggle");
 const siteMenu = document.querySelector("#site-menu");
+const footerBackToTop = document.querySelector(".footer-back-to-top");
+
+footerBackToTop?.addEventListener("click", (event) => {
+  event.preventDefault();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
 
 if (siteHeader) {
   const updateHeader = () => {
